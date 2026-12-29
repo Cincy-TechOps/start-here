@@ -16,6 +16,7 @@ Before contributing, familiarize yourself with the following terminology.
 | Clone | Create a local copy of a repository. |
 | Pull | Retrieve and integrate changes from a remote repository. |
 | Push | Upload local commits to a remote repository. |
+| Issue | A tracked task, bug, improvement, or discussion within a repository. |
 | Pull Request | A proposal to review and merge changes. |
 | Tag | A named reference to a specific commit, commonly used for versioning. |
 | Release | A published version of a repository associated with a tag. |
