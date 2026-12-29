@@ -27,5 +27,5 @@ You are not expected to know everything before getting involved. Ask questions a
 The goal is not to arrive knowing everything. The goal is to leave knowing more.
 
 ---
-
+<!-- markdownlint-disable MD033 -->
 <sub>Property of University of Cincinnati · School of Information Technology</sub>
